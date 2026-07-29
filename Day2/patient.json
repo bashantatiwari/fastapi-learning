@@ -1,0 +1,47 @@
+[
+  {
+    "patient_id": "P001",
+    "name": "Aarav Sharma",
+    "age": 28,
+    "gender": "Male",
+    "height_cm": 175,
+    "weight_kg": 70,
+    "bmi": 22.9
+  },
+  {
+    "patient_id": "P002",
+    "name": "Priya Singh",
+    "age": 34,
+    "gender": "Female",
+    "height_cm": 162,
+    "weight_kg": 58,
+    "bmi": 22.1
+  },
+  {
+    "patient_id": "P003",
+    "name": "Rohan Verma",
+    "age": 45,
+    "gender": "Male",
+    "height_cm": 180,
+    "weight_kg": 88,
+    "bmi": 27.2
+  },
+  {
+    "patient_id": "P004",
+    "name": "Ananya Joshi",
+    "age": 52,
+    "gender": "Female",
+    "height_cm": 158,
+    "weight_kg": 64,
+    "bmi": 25.6
+  },
+  {
+    "patient_id": "P005",
+    "name": "Kabir Thapa",
+    "age": 39,
+    "gender": "Male",
+    "height_cm": 170,
+    "weight_kg": 95,
+    "bmi": 32.9
+  }
+]
